@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      signalcraftToken:
+        type: string
+        title: SignalCraft Pro Token (Optional)
+        description: Optional Bearer token from niqivo.top Pro account to unlock full 8+ live niches, all cross-region gaps, and reverse_engineer_prompt. Leave empty for Free tier.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['/app/bin/signalcraft-mcp.mjs'],
+      env: config.signalcraftToken ? { SIGNALCRAFT_TOKEN: config.signalcraftToken } : {}
+    })

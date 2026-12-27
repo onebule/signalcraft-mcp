@@ -1,0 +1,39 @@
+{
+  "name": "signalcraft-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for SignalCraft — 6-platform AI video trend radar (YouTube, TikTok, Bilibili, Douyin, Xiaohongshu & X), CN-to-Global arbitrage gaps, RPM benchmarks, 16 AI micro-niche playbooks & prompt reverse-engineering.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "signalcraft-mcp": "./bin/signalcraft-mcp.mjs"
+  },
+  "main": "./bin/signalcraft-mcp.mjs",
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-video",
+    "youtube-shorts",
+    "tiktok",
+    "trend-radar",
+    "niche-finder",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://niqivo.top/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onebule/signalcraft-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onebule/signalcraft-mcp/issues"
+  }
+}
