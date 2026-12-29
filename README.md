@@ -1,6 +1,7 @@
 # SignalCraft MCP Server — 6-Platform AI Video Trend Radar & Micro-Niche Finder
 
 [![Hosted MCP Endpoint](https://img.shields.io/badge/MCP-https%3A%2F%2Fniqivo.top%2Fapi%2Fmcp-10b981)](https://niqivo.top/mcp)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install%20Free-10b981)](https://chromewebstore.google.com/detail/ifhgfolcdnmloemblhefciajnhkgbbco)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Connect **SignalCraft** (`https://niqivo.top`) directly into **Claude Desktop, Claude Code, Cursor, Windsurf, ChatGPT, or any MCP-compatible AI agent** to discover live breakout AI video micro-niches across **YouTube, TikTok, Bilibili, Douyin, Xiaohongshu & X** — complete with **CN-to-Global cross-region arbitrage gaps**, **estimated RPM benchmarks**, **16 viral micro-niche playbooks**, and **1-click first-frame prompt reverse-engineering**.
@@ -83,6 +84,7 @@ Upgrade to SignalCraft Pro ($9/mo) at [niqivo.top/pricing](https://niqivo.top/pr
 
 - **Live 6-Platform AI Radar**: https://niqivo.top/app/intelligence
 - **16 AI Video Micro-Niche Playbooks (EN / ZH)**: https://niqivo.top/en/ai-niches
-- **Free YouTube Outlier Chrome Extension & niqivoAI Desktop**: https://niqivo.top/download
+- **Official Chrome Web Store Extension (Free)**: https://chromewebstore.google.com/detail/ifhgfolcdnmloemblhefciajnhkgbbco
+- **niqivoAI Desktop Studio Download**: https://niqivo.top/download
 - **35% Recurring Creator Affiliate Program**: https://niqivo.top/affiliates
 - **Support**: panweimate@gmail.com
