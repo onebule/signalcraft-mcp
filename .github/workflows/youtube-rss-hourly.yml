@@ -1,0 +1,31 @@
+name: Hourly YouTube AI Seed RSS Radar
+
+on:
+  schedule:
+    - cron: '25 * * * *'
+  workflow_dispatch:
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger SignalCraft YouTube AI RSS Harvest
+        env:
+          RSS_CRON_TOKEN: ${{ secrets.RSS_CRON_TOKEN }}
+        run: |
+          if [ -z "$RSS_CRON_TOKEN" ]; then
+            echo "RSS_CRON_TOKEN secret is not set"
+            exit 1
+          fi
+          HTTP_CODE=$(curl -sS -w "\n%{http_code}" -X POST \
+            -H "Authorization: Bearer ${RSS_CRON_TOKEN}" \
+            --max-time 55 \
+            "https://youtube-niche-global-api.vercel.app/api/intelligence-rss-youtube" \
+            -o /tmp/rss_out.json | tail -n1)
+          echo "HTTP_STATUS=$HTTP_CODE"
+          cat /tmp/rss_out.json
+          echo ""
+          if [ "$HTTP_CODE" -lt 200 ] || [ "$HTTP_CODE" -ge 300 ]; then
+            exit 1
+          fi
